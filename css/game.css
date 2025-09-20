@@ -1,0 +1,50 @@
+.game {
+    text-align: center;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 800px; /* or whatever width the canvas will be */
+    padding: 1rem 0;
+}
+
+.game-info h2 {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: normal;
+}
+
+.game-info h2 span {
+    color: crimson;
+}
+
+#gameCanvas {
+    background: #1a1a1a;
+    border: .2rem solid crimson;
+    border-radius: .5rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.7);
+}
+
+.note {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: crimson;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}

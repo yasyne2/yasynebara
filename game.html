@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id='favicon' rel="shortcut icon" href="images/yasyn.jpg" type="image/x-png">
+    <title>Yasyne Bara - Game</title>
+
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/game.css">
+    <link rel="icon" type="image/ico" href="images/rt.ico">
+
+</head>
+<body>
+
+<!-- navbar section starts  -->
+<nav class="navbar">
+    <a href="index.html"> <i class="fas fa-home"></i> <span>home</span> </a>
+    <a href="about.html"> <i class="fas fa-user"></i> <span>about</span> </a>
+    <a href="portfolio.html"> <i class="fas fa-briefcase"></i> <span>portfolio</span> </a>
+    <a href="contact.html"> <i class="fas fa-address-book"></i> <span>contact</span> </a>
+    <a href="game.html"> <i class="fas fa-gamepad"></i> <span>game</span> </a>
+</nav>
+<!-- navbar section ends -->
+
+<!-- game section starts  -->
+<section class="game">
+    <h1 class="heading">Music <span>Game</span></h1>
+    <div class="game-container">
+        <div class="game-info">
+            <h2>Score: <span id="score">0</span></h2>
+            <button id="startGameBtn" class="btn">Start Game</button>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+</section>
+<!-- game section ends -->
+
+<script src="js/game.js"></script>
+
+</body>
+</html>
